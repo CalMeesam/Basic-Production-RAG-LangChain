@@ -1,0 +1,12 @@
+langchain
+langchain-core
+langchain-community
+langchain-openai
+langchain-text-splitters
+
+beautifulsoup4
+requests
+
+python-dotenv
+
+chromadb
